@@ -147,4 +147,29 @@
     .recolher{
         transform: rotate(180deg);
     }
+    .titulo1{
+        font-size: 30px;
+        margin-left: 35%;
+        margin-top: 5%;
+    }
+    .sub{
+        margin-left: 5.99%;
+    }
+    .subs{
+        font-size: 25px;
+    }
+    .fff{
+        margin-top: 5%;
+        width: 60%;
+    }
+    .ss1 img{
+        width: 200px;
+        height: 130px;
+    }
+    .ss1 div{
+        margin-left: 90px;
+    }
+    .all{
+        margin-top: 90px;
+    }
 }
